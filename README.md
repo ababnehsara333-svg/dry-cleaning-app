@@ -1,1 +1,1 @@
-# dry-cleaning-app
+Dry cleaning pickup & delivery platform (in progress)
